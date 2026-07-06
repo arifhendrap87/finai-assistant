@@ -1,0 +1,21 @@
+SOP DAN STRATEGI SCALPING USD/JPY - FINAI RUNTIME SYSTEM
+
+1. ATURAN PASAR & WAKTU (TIMING):
+   - Aktivitas scalping hanya diperbolehkan pada sesi pasar London (14.00 - 22.00 WIB) dan sesi New York (19.00 - 03.00 WIB) karena likuiditas mata uang USD/JPY berada pada titik tertinggi.
+   - Hindari mengambil posisi 15 menit sebelum dan setelah rilis berita ekonomi berdampak tinggi (High-Impact News) seperti US Non-Farm Payroll (NFP) atau keputusan suku bunga BOJ (Bank of Japan).
+
+2. TEKNIK ANALISIS (PIVOT POINTS):
+   - Gunakan grafik dengan kerangka waktu (Timeframe) 5 Menit (M5) untuk eksekusi.
+   - Area Beli (Long Open): Hanya dilakukan jika harga menyentuh atau mendekati level Support 1 (S1) atau Support 2 (S2) dan menunjukkan pola candlestick pembalikan arah (bullish reversal).
+   - Area Jual (Short Open): Hanya dilakukan jika harga menyentuh atau mendekati level Resistance 1 (R1) atau Resistance 2 (R2) dan menunjukkan pola candlestick bearish.
+
+3. MANAJEMEN RISIKO STRIS (MONEY MANAGEMENT):
+   - Batas toleransi kerugian maksimal (Stop Loss) disetel ketat pada jarak 10-15 pips dari titik entri.
+   - Target keuntungan (Take Profit) dipasang pada jarak minimal 20-30 pips (memenuhi Risk-to-Reward Ratio wajib 1:2).
+   - Ukuran lot maksimal per posisi adalah 0.05 lot untuk menjaga ketahanan modal pemula.
+
+4. PROTOKOL EMOSI & LIMIT HARIAN:
+   - Jika dalam 1 hari terjadi akumulasi 3 kali kerugian berturut-turut (3 consecutive losses), sistem internal trader wajib menghentikan seluruh aktivitas trading (Stop Trading) dan menutup aplikasi demi menjaga kestabilan psikologis.
+
+5. REGULATORY SANGGAHAN:
+   - Seluruh output FinAI murni bersifat edukasi simulasi rekayasa data. FinAI tidak memberikan sinyal instan buy/sell dan tidak bertanggung jawab atas kerugian finansial riil.
